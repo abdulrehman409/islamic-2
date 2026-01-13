@@ -1,0 +1,7 @@
+{
+  "name": "Islamic Companion",
+  "description": "A fully offline Islamic utility app featuring prayer times, Qibla direction, Hijri calendar, and Islamic events.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
